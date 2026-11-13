@@ -1,0 +1,1 @@
+const r=require("express").Router(),c=require("../controllers/products"),u=require("../middleware/upload"),{auth,admin}=require("../middleware/auth");r.get("/",c.list);r.post("/",auth,admin,u.single("image"),c.create);r.put("/:id",auth,admin,u.single("image"),c.update);r.delete("/:id",auth,admin,c.remove);module.exports=r;

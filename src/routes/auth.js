@@ -1,0 +1,1 @@
+const r=require("express").Router(),c=require("../controllers/auth"),{auth}=require("../middleware/auth");r.post("/register",c.register);r.post("/login",c.login);r.post("/admin-login",c.adminLogin);module.exports=r;

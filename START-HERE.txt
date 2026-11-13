@@ -1,0 +1,12 @@
+VEYRO QUICK START
+
+1) Extract this ZIP and open the folder in VS Code.
+2) In terminal: npm install
+3) cp .env.example .env
+4) Edit .env with your Supabase password, a random JWT_SECRET (openssl rand -hex 32), and a strong ADMIN_PASSWORD.
+5) npm run dev
+6) Storefront: http://localhost:5000
+7) Admin dashboard: http://localhost:5000/admin.html
+
+WhatsApp order handoff is configured for +91 63855 37702. After an order is saved, WhatsApp opens with the order details prefilled. The customer must tap Send.
+Payment is currently manual/pending; no payment gateway or automatic QR verification is enabled.
